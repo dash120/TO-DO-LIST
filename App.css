@@ -1,0 +1,120 @@
+/* Reset */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+.page{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: linear-gradient(135deg,#6a11cb,#2575fc);
+}
+
+/* Card container */
+.todo-card{
+background:white;
+width:400px;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.title{
+text-align:center;
+margin-bottom:20px;
+color:#333;
+}
+
+/* Input section */
+.input-section{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.input-section input{
+flex:1;
+padding:10px;
+border-radius:8px;
+border:1px solid #ddd;
+font-size:14px;
+}
+
+.input-section input:focus{
+outline:none;
+border-color:#2575fc;
+}
+
+/* Add button */
+.input-section button{
+padding:10px 15px;
+border:none;
+background:#2575fc;
+color:white;
+border-radius:8px;
+cursor:pointer;
+transition:0.2s;
+}
+
+.input-section button:hover
+
+/* Todo list */
+.todo-list{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+/* Each todo */
+.todo-item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 12px;
+background:#f6f7fb;
+border-radius:8px;
+transition:0.2s;
+}
+
+.todo-item:hover
+
+/* Task label */
+.task{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:15px;
+}
+
+/* Completed text */
+.completed{
+text-decoration:line-through;
+color:gray;
+}
+
+/* Delete button */
+.delete{
+border:none;
+background:transparent;
+font-size:16px;
+cursor:pointer;
+color:#ff4d4d;
+transition:0.2s;
+}
+
+.delete:hover{
+transform:scale(1.2);
+}
+
+/* Empty message */
+.empty{
+text-align:center;
+color:#777;
+font-size:14px;
+}
